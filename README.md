@@ -10,6 +10,8 @@
 
 <br />
 
+[View the DevShield interface walkthrough on ZAURA](https://zaura.world/work/engineering/devshield) to see how a developer reviews a finding and evaluates a proposed fix.
+
 ## 🚀 Overview
 **DevShield AI X** is a production-grade DevSecOps platform designed to natively integrate offensive security capabilities, static code analysis (SAST), and Machine Learning (ML) driven anomaly detection directly into modern developer workflows.
 
